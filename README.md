@@ -4,8 +4,6 @@ Ranks job descriptions against a resume by **semantic similarity** (sentence
 embeddings + FAISS vector search) instead of keyword overlap — the same
 weakness most ATS keyword filters have.
 
-See `docs/ROADMAP.md` for the full build plan, day-by-day.
-
 ## Quick start
 
 ```bash
